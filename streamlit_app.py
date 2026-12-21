@@ -46,7 +46,7 @@ if ingredients_list:
         st.subheader(fruit_chosen + 'Nutrition Information')
         fruityvice_response = requests.get("https://fruityvice.com/api/fruit/" + fruit_chosen)
       #new section to display smoothiefroot nutrition information
-        smoothiefroot_response = requests.get("https://my.smoothiefroot.vom/api/fruit/watermelon")
+        smoothiefroot_response = requests.get("https://my.smoothiefroot.com/api/fruit/watermelon")
         #st.text(smoothiefroot_response.json)
         sf_df =sf.dataframe(data=smoothiefroot_response.json(),use_container_width = True)
 
