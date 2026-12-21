@@ -1,4 +1,9 @@
 #requirements.txt
+streamli
+snowflake-snowpark-python
+pandas
+requests
+
 name: app_environment
 channels:
   - snowflake
